@@ -1,13 +1,10 @@
-Welcome to the chervony wiki!
 <p align="center">
-  <img src="https://github.com/charlesfinney/linux_course/blob/master/page_media/images/LinuxFilesystem.png" width="400" alt="Linux Filesystem Basics">
+  <img src="https://github.com/charlesfinney/chervony/" width="400" alt="Chervony Mobile App">
   
-
-# Project: 
-Your project’s name is the first thing people will see upon scrolling down to your README, and is included upon creation of your README file.
+# Project: Chervony
 
 ## Description: 
-A description of your project follows. A good description is clear, short, and to the point. Describe the importance of your project, and what it does.
+Russian app for crypto ATM's and Michelin guide for establishments accepting crypto currencies+
 
 ## Table of Contents: 
 [Solidity tutorials](#solidity-tutorials)  
@@ -18,11 +15,15 @@ A description of your project follows. A good description is clear, short, and t
 [Credits](#credits)  
 [Solidity tutorials](#solidity-tutorials)  
   
+## Purpose: 
+
+## Defining out Customers and Painpoints;
+Tourists and Locals looking for the nearest BTC ATM
 ## Installation: 
 Installation is the next section in an effective README. Tell other users how to install your project locally. Optionally, include a gif to make the process even more clear for other people.
 
 <sup>[back to table of contents](#table-of-contents)</sup>
-
+*-
 ## Usage: 
 The next section is usage, in which you instruct other people on how to use your project after they’ve installed it. This would also be a good place to include screenshots of your project in action.
 ![Linux Filesystem Basics](https://github.com/charlesfinney/linux_course/blob/master/page_media/images/LinuxFilesystem.png)
