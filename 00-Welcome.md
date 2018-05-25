@@ -2,7 +2,7 @@
   <img src="https://github.com/charlesfinney/chervony/" width="400" alt="Chervony Mobile App">
   
 # Project: Chervony
-
+https://hackernoon.com/building-an-app-do-these-things-a000d99bd6e9
 ## Description: 
 Russian app for crypto ATM's and Michelin guide for establishments accepting crypto currencies+
 
