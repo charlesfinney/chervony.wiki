@@ -11,8 +11,8 @@ Russian app for crypto ATM's and Michelin guide for establishments accepting cry
 [](#usage)  
 [](#)  
 [](#)  
-[Support us](#find_this_useful)  
-[contact](#contact)  
+[Support the Cause](#support_the_cause)  
+[Do contact us](#contact)  
 [Credits](#credits)  
 [](#)  
   
@@ -66,7 +66,8 @@ Contributions are very welcome: [Submit tutorial](https://github.com/charlesfinn
 ----------------------------------
 
 
-## Find this useful?
+## Support the Cause 
+Find this useful?
 
 If you'd like to donate towards our efforts in the open source world, you can use the following wallet addresses, and any contributions (no matter how small) will be deeply appreciated.
 
