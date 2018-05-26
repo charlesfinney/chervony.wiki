@@ -11,7 +11,7 @@ Russian app for crypto ATM's and Michelin guide for establishments accepting cry
 [](#usage)  
 [](#)  
 [](#)  
-[Support the Cause](#support_the_cause)  
+[Support the Cause](#support-the-cause)  
 [Do contact us](#contact)  
 [Credits](#credits)  
 [](#)  
@@ -79,7 +79,20 @@ If you'd like to donate towards our efforts in the open source world, you can us
 
 <sup>[back to table of contents](#table-of-contents)</sup>
 ## contact:
-|Click zoom.us]()  |  Zoom 589-756-1542
+[Zoom 589-756-1542](https://zoom.us/j/5897561542) 
+You are invited to a Zoom meeting now. 
+
+Join from PC, Mac, Linux, iOS or Android: https://zoom.us/j/5897561542
+
+Or iPhone one-tap:  
+    US: +14086380986,,5897561542#  or +16465588665,,5897561542#  
+Or Telephone:  
+    Dial(for higher quality, dial a number based on your current location):  
+        US: +1 408 638 0986  or +1 646 558 8665  
+    Meeting ID: 589 756 1542  
+    International numbers available: https://zoom.us/u/d5tyQ1qz1  
+  
+
 ## Credits: 
 Anatoly Burov - Lead Developer
 Charles Finney - Co-Founder
