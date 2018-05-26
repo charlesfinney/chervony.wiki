@@ -32,10 +32,14 @@ Russian app for crypto ATM's and Michelin guide for establishments accepting cry
 *    [License](#license) 
 ***
 ## Contribute to the Project
+[Project Pad enables companies to install transparent planning processes. We identify matching project roles and employees (or freelancers) based on skill requirements and individual competencies.](https://project-pad.com/?ref=betalist)
 
 <sup>[back to table of contents](#table-of-contents)</sup>
 
 ## Project Objective and Scope
+1. Who is the app for?
+1. What problem does it attack?
+1. What are the benefits?
 
 <sup>[back to table of contents](#table-of-contents)</sup>
 
@@ -57,7 +61,8 @@ Russian app for crypto ATM's and Michelin guide for establishments accepting cry
 <sup>[back to table of contents](#table-of-contents)</sup>
 
 ## Name and Tagline
-
+[launchaco](https://www.launchaco.com/logo)
+[99designs](https://99designs.com/logo-design) will create a logo for you
 <sup>[back to table of contents](#table-of-contents)</sup>
 
 ### Logo and Trademarks
@@ -69,6 +74,8 @@ Russian app for crypto ATM's and Michelin guide for establishments accepting cry
 <sup>[back to table of contents](#table-of-contents)</sup>
 
 ##  Wireframing and Mockups
+* [overflow; user flow diagrams that tell a story.](https://overflow.io/?ref=betalist)
+* [sketchapp.com](https://sketchapp.com/)
 
 <sup>[back to table of contents](#table-of-contents)</sup>
 
@@ -117,6 +124,12 @@ Russian app for crypto ATM's and Michelin guide for establishments accepting cry
 <sup>[back to table of contents](#table-of-contents)</sup>
 
 ### Project Promotion
+* Promote your articles with [Quuu]()
+* Promote your video with [Brandzooka]()
+* Promote your idea with [Reddit]()
+* Promote your landing page with [Launching Next](), [Startup Tabs](), [Reddit]
+* Promote your functional beta version with [Betalist](https://betalist.com/), [Launching Next](https://www.launchingnext.com/submit/), [Startup Buffer](https://startupbuffer.com/), [Hacker News](https://news.ycombinator.com/show), [Reddit](https://www.reddit.com/r/startups/)
+* Promote your launch with [Product Hunt](https://growthhackers.com/articles/how-to-get-featured-on-product-hunt), [Launching Next](https://www.launchingnext.com/submit/), [Startup Buffer](https://startupbuffer.com/), [Hacker News](https://news.ycombinator.com/show), [Reddit](https://www.reddit.com/r/startups/)
 
 <sup>[back to table of contents](#table-of-contents)</sup>
 
