@@ -1,21 +1,36 @@
-<p align="center">
-  <img src="https://github.com/charlesfinney/chervony/" width="400" alt="Chervony Mobile App">
-  
-# Project: Chervony
-https://hackernoon.com/building-an-app-do-these-things-a000d99bd6e9
-## Description: 
+<p align="center"><img src="https://github.com/charlesfinney/chervony/" width="400" alt="Chervony Mobile App"></p>
+
+## Project Purpose: 
 Russian app for crypto ATM's and Michelin guide for establishments accepting crypto currencies+
 
 ## Table of Contents: 
-[](#)  
-[](#usage)  
-[](#)  
-[](#)  
-[Support the Cause](#support-the-cause)  
-[Do contact us](#contact)  
-[Credits](#credits)  
-[](#)  
-  
+*    [Contribute to the Project](#)  
+*    [Project Objective & Scope](#)  
+     *    [Target Customers](#usage)  
+     *    [Painpoints & Solutions](#)  
+     *    [Competitive Examples](#) 
+     *    [Revenue Model](#)  
+*    [Name & Tagline](#)  
+     *    [Logo & Trademarks](#) 
+     *    [Domain registration](#) 
+*    [Wireframing & Mockups](#) 
+*    [Timeline](#) 
+*    [Project Management](#) 
+     *    [Technological Requirements](#) 
+     *    [Project Budget](#) 
+     *    [Dev Environment](#) 
+     *    [Testing](#) 
+     *    [Project Deployment](#) 
+*    [Project Marketing](#)  
+     *    [Landing page](#)
+     *    [Medium Article](#) 
+     *    [Explainer Video](#)
+     *    [Project Promotion](#)
+*    [Support the Project](#support-the-cause)  
+*    [Contact us](#contact)  
+*    [Credits](#credits)  
+
+***
 ## Purpose: 
 
 ## Defining out Customers and Painpoints;
@@ -92,7 +107,6 @@ Or Telephone:
     Meeting ID: 589 756 1542  
     International numbers available: https://zoom.us/u/d5tyQ1qz1  
   
-
 ## Credits: 
 Anatoly Burov - Lead Developer
 Charles Finney - Co-Founder
