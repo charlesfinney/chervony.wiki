@@ -4,36 +4,123 @@
 Russian app for crypto ATM's and Michelin guide for establishments accepting crypto currencies+
 
 ## Table of Contents: 
-*    [Contribute to the Project](#)  
-*    [Project Objective & Scope](#)  
-     *    [Target Customers](#usage)  
-     *    [Painpoints & Solutions](#)  
-     *    [Competitive Examples](#) 
-     *    [Revenue Model](#)  
-*    [Name & Tagline](#)  
-     *    [Logo & Trademarks](#) 
-     *    [Domain registration](#) 
-*    [Wireframing & Mockups](#) 
-*    [Timeline](#) 
-*    [Project Management](#) 
-     *    [Technological Requirements](#) 
-     *    [Project Budget](#) 
-     *    [Dev Environment](#) 
-     *    [Testing](#) 
-     *    [Project Deployment](#) 
-*    [Project Marketing](#)  
-     *    [Landing page](#)
-     *    [Medium Article](#) 
-     *    [Explainer Video](#)
-     *    [Project Promotion](#)
+*    [Contribute to the Project](#contribute-to-the_project)  
+*    [Project Objective & Scope](#project-objective-&-scope)  
+     *    [Target Customers](#target-customers)  
+     *    [Painpoints & Solutions](#painpoints-&-solutions)  
+     *    [Competitive Examples](#competitive-examples) 
+     *    [Revenue Model](#revenue-model)  
+*    [Name & Tagline](#name-&-tagline)  
+     *    [Logo & Trademarks](#logo-&-trademarks) 
+     *    [Domain Registration](#domain-registration) 
+*    [Wireframing & Mockups](#wireframing-&-mockups) 
+*    [Timeline](#timeline) 
+*    [Project Management](#project-management) 
+     *    [Technological Requirements](#technological-requirements) 
+     *    [Project Budget](#project-budget) 
+     *    [Dev Environment](#dev-environment) 
+     *    [Testing](#testing) 
+     *    [Project Deployment](#project-deployment) 
+*    [Project Marketing](#project-marketing)  
+     *    [Landing page](#landing-page)
+     *    [Medium Article](#medium-article) 
+     *    [Explainer Video](#explainer-video)
+     *    [Project Promotion](#project-promotion)
 *    [Support the Project](#support-the-cause)  
 *    [Contact us](#contact)  
 *    [Credits](#credits)  
 
 ***
-## Purpose: 
+## Contribute to the Project
 
-## Defining out Customers and Painpoints;
+<sup>[back to table of contents](#table-of-contents)</sup>
+
+## Project Objective & Scope
+
+<sup>[back to table of contents](#table-of-contents)</sup>
+
+### Target Customers
+* Tourists and Locals looking for the nearest BTC ATM
+<sup>[back to table of contents](#table-of-contents)</sup>
+
+### Painpoints & Solutions
+
+<sup>[back to table of contents](#table-of-contents)</sup>
+
+### Competitive Examples
+
+<sup>[back to table of contents](#table-of-contents)</sup>
+
+### Revenue Model
+
+<sup>[back to table of contents](#table-of-contents)</sup>
+
+## Name & Tagline
+
+<sup>[back to table of contents](#table-of-contents)</sup>
+
+### Logo & Trademarks
+
+<sup>[back to table of contents](#table-of-contents)</sup>
+
+### Domain registration
+
+<sup>[back to table of contents](#table-of-contents)</sup>
+
+##  Wireframing & Mockups
+
+<sup>[back to table of contents](#table-of-contents)</sup>
+
+## Timeline
+
+<sup>[back to table of contents](#table-of-contents)</sup>
+
+## Project Management
+
+<sup>[back to table of contents](#table-of-contents)</sup>
+
+### Technological Requirements
+
+<sup>[back to table of contents](#table-of-contents)</sup>
+
+### Project Budget
+
+<sup>[back to table of contents](#table-of-contents)</sup>
+
+### Dev Environment
+
+<sup>[back to table of contents](#table-of-contents)</sup>
+
+### Testing
+
+<sup>[back to table of contents](#table-of-contents)</sup>
+
+### Project Deployment
+
+<sup>[back to table of contents](#table-of-contents)</sup>
+
+## Project Marketing
+
+<sup>[back to table of contents](#table-of-contents)</sup>
+
+### Landing page
+
+<sup>[back to table of contents](#table-of-contents)</sup>
+
+### Medium Article
+
+<sup>[back to table of contents](#table-of-contents)</sup>
+
+### Explainer Video
+
+<sup>[back to table of contents](#table-of-contents)</sup>
+
+### Project Promotion
+
+<sup>[back to table of contents](#table-of-contents)</sup>
+
+***
+## Defining our Customers and Painpoints;
 Tourists and Locals looking for the nearest BTC ATM
 ## Installation: 
 Installation is the next section in an effective README. Tell other users how to install your project locally. Optionally, include a gif to make the process even more clear for other people.
