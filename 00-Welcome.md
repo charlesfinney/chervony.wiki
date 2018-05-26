@@ -7,13 +7,14 @@ https://hackernoon.com/building-an-app-do-these-things-a000d99bd6e9
 Russian app for crypto ATM's and Michelin guide for establishments accepting crypto currencies+
 
 ## Table of Contents: 
-[Solidity tutorials](#solidity-tutorials)  
-[Usage](#usage)  
-[Contributing](#contributing)  
-[Solidity tutorials](#solidity-tutorials)  
-[Solidity tutorials](#solidity-tutorials)  
+[](#)  
+[](#usage)  
+[](#)  
+[](#)  
+[Support us](#find_this_useful)  
+[contact](#contact)  
 [Credits](#credits)  
-[Solidity tutorials](#solidity-tutorials)  
+[](#)  
   
 ## Purpose: 
 
@@ -79,9 +80,9 @@ If you'd like to donate towards our efforts in the open source world, you can us
 ## contact:
 |Click zoom.us]()  |  Zoom 589-756-1542
 ## Credits: 
-Anatoly Burov - Lead Devloper
-Charles Finney - Co founder
-
+Anatoly Burov - Lead Developer
+Charles Finney - Co-Founder
+Tim Roosevelt - Co-Founder
 Include a section for credits in order to highlight and link to the authors of your project.
 
 ## License
