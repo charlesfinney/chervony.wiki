@@ -4,16 +4,16 @@
 Russian app for crypto ATM's and Michelin guide for establishments accepting crypto currencies+
 
 ## Table of Contents: 
-*    [Contribute to the Project](#contribute-to-the_project)  
-*    [Project Objective and Scope](#project-objective-&-scope)  
+*    [Contribute to the Project](#contribute-to-the-project)  
+*    [Project Objective and Scope](#project-objective-and-scope)  
      *    [Target Customers](#target-customers)  
-     *    [Painpoints & Solutions](#painpoints-&-solutions)  
+     *    [Painpoints and Solutions](#painpoints-and-solutions)  
      *    [Competitive Examples](#competitive-examples) 
      *    [Revenue Model](#revenue-model)  
-*    [Name & Tagline](#name-&-tagline)  
-     *    [Logo & Trademarks](#logo-&-trademarks) 
+*    [Name and Tagline](#name-and-tagline)  
+     *    [Logo and Trademarks](#logo-and-trademarks) 
      *    [Domain Registration](#domain-registration) 
-*    [Wireframing & Mockups](#wireframing-&-mockups) 
+*    [Wireframing and Mockups](#wireframing-and-mockups) 
 *    [Timeline](#timeline) 
 *    [Project Management](#project-management) 
      *    [Technological Requirements](#technological-requirements) 
@@ -44,7 +44,7 @@ Russian app for crypto ATM's and Michelin guide for establishments accepting cry
 
 <sup>[back to table of contents](#table-of-contents)</sup>
 
-### Painpoints & Solutions
+### Painpoints and Solutions
 
 <sup>[back to table of contents](#table-of-contents)</sup>
 
@@ -56,11 +56,11 @@ Russian app for crypto ATM's and Michelin guide for establishments accepting cry
 
 <sup>[back to table of contents](#table-of-contents)</sup>
 
-## Name & Tagline
+## Name and Tagline
 
 <sup>[back to table of contents](#table-of-contents)</sup>
 
-### Logo & Trademarks
+### Logo and Trademarks
 
 <sup>[back to table of contents](#table-of-contents)</sup>
 
@@ -68,7 +68,7 @@ Russian app for crypto ATM's and Michelin guide for establishments accepting cry
 
 <sup>[back to table of contents](#table-of-contents)</sup>
 
-##  Wireframing & Mockups
+##  Wireframing and Mockups
 
 <sup>[back to table of contents](#table-of-contents)</sup>
 
@@ -181,6 +181,7 @@ If you'd like to donate towards our efforts in the open source world, you can us
 - **[SC](http://coinbin.org/sc)**: `$$$$$$`
 
 <sup>[back to table of contents](#table-of-contents)</sup>
+
 ## contact:
 [Zoom 589-756-1542](https://zoom.us/j/5897561542) 
 You are invited to contact us via a Zoom meeting. 
@@ -194,12 +195,16 @@ Or Telephone:
         US: +1 408 638 0986  or +1 646 558 8665  
     Meeting ID: 589 756 1542  
     International numbers available: https://zoom.us/u/d5tyQ1qz1  
+
+<sup>[back to table of contents](#table-of-contents)</sup>
   
 ## Credits: 
 Anatoly Burov - Lead Developer
 Charles Finney - Co-Founder
 Tim Roosevelt - Co-Founder
 Include a section for credits in order to highlight and link to the authors of your project.
+
+<sup>[back to table of contents](#table-of-contents)</sup>
 
 ## License
 
