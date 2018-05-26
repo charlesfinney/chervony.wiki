@@ -29,7 +29,7 @@ Russian app for crypto ATM's and Michelin guide for establishments accepting cry
 *    [Support the Project](#support-the-cause)  
 *    [Contact us](#contact)  
 *    [Credits](#credits)  
-
+*    [License](#license) 
 ***
 ## Contribute to the Project
 
@@ -209,3 +209,5 @@ Include a section for credits in order to highlight and link to the authors of y
 ## License
 
 The content of this project itself is licensed under the [Creative Commons Attribution 3.0 license](https://creativecommons.org/licenses/by/3.0/us/deed.en_US), and the underlying source code used to format and display that content is licensed under the [MIT license](https://opensource.org/licenses/mit-license.php).
+
+<sup>[back to table of contents](#table-of-contents)</sup>
