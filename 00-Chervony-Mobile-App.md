@@ -5,7 +5,7 @@ Russian app for crypto ATM's and Michelin guide for establishments accepting cry
 
 ## Table of Contents: 
 *    [Contribute to the Project](#contribute-to-the_project)  
-*    [Project Objective & Scope](#project-objective-&-scope)  
+*    [Project Objective and Scope](#project-objective-&-scope)  
      *    [Target Customers](#target-customers)  
      *    [Painpoints & Solutions](#painpoints-&-solutions)  
      *    [Competitive Examples](#competitive-examples) 
@@ -35,12 +35,13 @@ Russian app for crypto ATM's and Michelin guide for establishments accepting cry
 
 <sup>[back to table of contents](#table-of-contents)</sup>
 
-## Project Objective & Scope
+## Project Objective and Scope
 
 <sup>[back to table of contents](#table-of-contents)</sup>
 
 ### Target Customers
 * Tourists and Locals looking for the nearest BTC ATM
+
 <sup>[back to table of contents](#table-of-contents)</sup>
 
 ### Painpoints & Solutions
