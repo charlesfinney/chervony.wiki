@@ -1,7 +1,14 @@
+## Todo
+* add  hero image
+* add contact links 
+* setup contribute info or links with new issue template
 <p align="center"><img src="https://github.com/charlesfinney/chervony/" width="400" alt="Chervony Mobile App"></p>
 
 ## Project Purpose: 
 Russian app for crypto ATM's and Michelin guide for establishments accepting crypto currencies+
+
+## Contribute info or links
+Contributions are very welcome: [Submit info or links](https://github.com/charlesfinney/colearning_roadmap/issues/new)
 
 ## Table of Contents: 
 *    [Contribute to the Project](#contribute-to-the-project)  
@@ -21,11 +28,13 @@ Russian app for crypto ATM's and Michelin guide for establishments accepting cry
      *    [Dev Environment](#dev-environment) 
      *    [Testing](#testing) 
      *    [Project Deployment](#project-deployment) 
+     *    [Welcome Aboard page](#welcome-aboard-page) 
 *    [Project Marketing](#project-marketing)  
      *    [Landing page](#landing-page)
      *    [Medium Article](#medium-article) 
      *    [Explainer Video](#explainer-video)
      *    [Project Promotion](#project-promotion)
+*    [Accompaniments](#accompaniments)
 *    [Support the Project](#support-the-cause)  
 *    [Contact us](#contact)  
 *    [Credits](#credits)  
@@ -179,10 +188,12 @@ Larger projects often have sections on contributing to their project, in which c
 
 Contributions are very welcome: [Submit tutorial](https://github.com/charlesfinney/colearning_roadmap/issues/new)
 
+## Accompaniments
+
+<sup>[back to table of contents](#table-of-contents)</sup>
+
 ----------------------------------
-
-
-## Support the Cause 
+## Support the Project 
 Find this useful?
 
 If you'd like to donate towards our efforts in the open source world, you can use the following wallet addresses, and any contributions (no matter how small) will be deeply appreciated.
