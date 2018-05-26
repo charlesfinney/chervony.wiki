@@ -34,6 +34,7 @@ Contributions are very welcome: [Submit info or links](https://github.com/charle
      *    [Medium Article](#medium-article) 
      *    [Explainer Video](#explainer-video)
      *    [Project Promotion](#project-promotion)
+*    [Join Our Team](#join-our-team)
 *    [Accompaniments](#accompaniments)
 *    [Support the Project](#support-the-cause)  
 *    [Contact us](#contact)  
@@ -116,6 +117,10 @@ Contributions are very welcome: [Submit info or links](https://github.com/charle
 
 <sup>[back to table of contents](#table-of-contents)</sup>
 
+### Welcome aboard page
+
+<sup>[back to table of contents](#table-of-contents)</sup>
+
 ## Project Marketing
 
 <sup>[back to table of contents](#table-of-contents)</sup>
@@ -184,11 +189,22 @@ Larger projects often have sections on contributing to their project, in which c
 
 <sup>[back to table of contents](#table-of-contents)</sup>  
 
-## How to contribute
+## Join Our Team
 
-Contributions are very welcome: [Submit tutorial](https://github.com/charlesfinney/colearning_roadmap/issues/new)
+Contributions are very welcome: 
+Examples
+– writing instructions on wiki
+– writing instructions on forum
+– recording video instructions for our youtube channel
+– developing custom add-ons or modules
+– writing installation or configuration scripts
+– improving our project in some way
+
+<sup>[back to table of contents](#table-of-contents)</sup>  
 
 ## Accompaniments
+* [MEGA!](https://mega.nz) end-to-end encrypted cloud collaboration platform
+
 
 <sup>[back to table of contents](#table-of-contents)</sup>
 
