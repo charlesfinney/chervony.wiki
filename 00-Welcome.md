@@ -80,7 +80,7 @@ If you'd like to donate towards our efforts in the open source world, you can us
 <sup>[back to table of contents](#table-of-contents)</sup>
 ## contact:
 [Zoom 589-756-1542](https://zoom.us/j/5897561542) 
-You are invited to a Zoom meeting now. 
+You are invited to contact us via a Zoom meeting. 
 
 Join from PC, Mac, Linux, iOS or Android: https://zoom.us/j/5897561542
 
