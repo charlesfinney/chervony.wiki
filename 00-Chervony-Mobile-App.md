@@ -1,6 +1,7 @@
 ## Todo
 * add  hero image
 * add contact links 
+* contact mentors & Advisers 
 * setup contribute info or links with new issue template
 <p align="center"><img src="https://github.com/charlesfinney/chervony/" width="400" alt="Chervony Mobile App"></p>
 
@@ -22,6 +23,7 @@ Contributions are very welcome: [Submit info or links](https://github.com/charle
      *    [Domain Registration](#domain-registration) 
 *    [Wireframing and Mockups](#wireframing-and-mockups) 
 *    [Timeline](#timeline) 
+*    [Mentors and Advisers](#mentors-and-advisers) 
 *    [Project Management](#project-management) 
      *    [Technological Requirements](#technological-requirements) 
      *    [Project Budget](#project-budget) 
@@ -91,6 +93,14 @@ Contributions are very welcome: [Submit info or links](https://github.com/charle
 
 ## Timeline
 
+<sup>[back to table of contents](#table-of-contents)</sup>
+
+## Mentors and Advisers
+[Igor Arvid Trubin](http://trub.in/)  
+[Sally Stratso](https://www.sallystratso.com/)  
+[Lawrence Mills Davis](http://project10x.com/bio/)  
+  
+  
 <sup>[back to table of contents](#table-of-contents)</sup>
 
 ## Project Management
