@@ -49,7 +49,7 @@ Contributions are very welcome: [Submit info or links](https://github.com/charle
 <sup>[back to table of contents](#table-of-contents)</sup>
 
 ## Project Objective and Scope
-1. Who is the app for?
+1. Who is the project for?
 1. What problem does it attack?
 1. What are the benefits?
 
