@@ -215,6 +215,7 @@ Examples
 
 ## Accompaniments
 * [MEGA!](https://mega.nz) end-to-end encrypted cloud collaboration platform
+* [fman](https://fman.io/) Dual-pane file manager for Mac, Windows and Linux
 
 
 <sup>[back to table of contents](#table-of-contents)</sup>
