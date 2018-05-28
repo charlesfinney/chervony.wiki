@@ -8,8 +8,7 @@
 ## Project Purpose: 
 Russian app for crypto ATM's and Michelin guide for establishments accepting crypto currencies+
 
-## Contribute info or links
-Contributions are very welcome: [Submit info or links](https://github.com/charlesfinney/colearning_roadmap/issues/new)
+#### You are very welcome to [contribute info or links](https://github.com/charlesfinney/colearning_roadmap/issues/new)
 
 ## Table of Contents: 
 *    [Contribute to the Project](#contribute-to-the-project)  
@@ -69,6 +68,16 @@ Contributions are very welcome: [Submit info or links](https://github.com/charle
 <sup>[back to table of contents](#table-of-contents)</sup>
 
 ### Revenue Model
+Opportunities for community or opposition apps, some will not want google assistant rankings 
+1. Advertisements  
+1. Create more in-app purchases for your users.  
+ With in-app purchases, make sure that you are selling the in-app purchases, you’re presenting it to people, and you are consistently adding more things people will buy.  
+1. Subscription model  
+The subscription is: “You’re inside the app, here’s a pay wall, there’s a subscription, and on the other side is all these premium content. Make that a subscription and you will see something really, really amazing happen to your revenue reports as you go through the year.
+exits strategies:   
+1. Super apps / assistants  
+1. Streamed to device  
+  Most popular apps are just optimized websites, integrated in a extra program. If sites like Facebook and YouTube were better optimized inside browsers, all those apps would be redundant. 
 
 <sup>[back to table of contents](#table-of-contents)</sup>
 
