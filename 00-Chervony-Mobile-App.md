@@ -78,7 +78,8 @@ Contributions are very welcome: [Submit info or links](https://github.com/charle
 <sup>[back to table of contents](#table-of-contents)</sup>
 
 ### Logo and Trademarks
-
+[Online International Trademark Search Engines](https://www.trademarkia.com/)   
+ 
 <sup>[back to table of contents](#table-of-contents)</sup>
 
 ### Domain registration
@@ -145,6 +146,13 @@ Contributions are very welcome: [Submit info or links](https://github.com/charle
 <sup>[back to table of contents](#table-of-contents)</sup>
 
 ### Explainer Video
+explainer video is a short and informative video about your project  
+well known examples include [Dropbox](https://www.youtube.com/watch?v=w4eTR7tci6A)  
+Another great example of an explainer video [Airbnb](https://vimeo.com/86659940)  
+[that 90% of people say that video has been helpful](https://blog.hubspot.com/marketing/video-marketing-statistics#sm.000s5sejb1a9wczgrk510tpvr601t)  
+[Animated explainer videos](https://hound-studio.com/)  
+  
+[Eye-tracking studies show internet readers pay close attention to information-carrying images](https://www.nngroup.com/articles/photos-as-web-content/)  
 
 <sup>[back to table of contents](#table-of-contents)</sup>
 
@@ -210,15 +218,17 @@ Examples
 – developing custom add-ons or modules
 – writing installation or configuration scripts
 – improving our project in some way
+  
+Payout range from $50 up to $500 per contribution depending on module complexity.
+Join now! Start developing. Help others and get paid.  
 
 <sup>[back to table of contents](#table-of-contents)</sup>  
 
 ## Accompaniments
 * [MEGA!](https://mega.nz) end-to-end encrypted cloud collaboration platform
-* [fman](https://fman.io/) Dual-pane file manager for Mac, Windows and Linux
-
-
+* [fman](https://fman.io/) Dual-pane file manager for Mac, Windows and Linux  
 <sup>[back to table of contents](#table-of-contents)</sup>
+[De-Google Yourself with NextCloud (also CPanel Intro)](https://youtu.be/6Nwt4hmVYBY)
 
 ----------------------------------
 ## Support the Project 
