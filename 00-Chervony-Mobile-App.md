@@ -119,8 +119,11 @@ exits strategies:
 <sup>[back to table of contents](#table-of-contents)</sup>
 
 ### Technological Requirements
-Geocode and Geoparse Places to X, Y, and Z - worldwide  
-https://geocode.xyz/%20,%20St%20Petersburg,%20RU
+#### Geocode and Geoparse Places to X, Y, and Z - worldwide  
+https://geocode.xyz/%20,%20St%20Petersburg,%20RU  
+#### [Angage](https://angage.net/)
+Private info on thousands of e-commerce stores and products.
+https://angage.net/sales-map
 <sup>[back to table of contents](#table-of-contents)</sup>
 
 ### Project Budget
@@ -170,7 +173,7 @@ Another great example of an explainer video [Airbnb](https://vimeo.com/86659940)
 ### Project Promotion
 
 Apart from writing articles and posting on social feeds/groups/hashtags/etc use [Buffer](https://buffer.com/), you can proudly shout about your project to anyone who will listen. Obviously, you’ve got your email list [Mailchimp](https://mailchimp.com/) that you started with your [Instapage](https://instapage.com/) integration and you send progress emails, offers/contests, beta periods, and article emails
-
+* add your product to [indiehackers](https://www.indiehackers.com/new-product)
 * Promote your articles with [Quuu](https://www.quuupromote.co/)
 * Promote your video with [Brandzooka](https://brandzooka.com/content-creators)
 * Promote your idea with [Reddit](https://www.reddit.com/r/startups/)
