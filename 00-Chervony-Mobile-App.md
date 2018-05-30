@@ -166,10 +166,13 @@ Another great example of an explainer video [Airbnb](https://vimeo.com/86659940)
 <sup>[back to table of contents](#table-of-contents)</sup>
 
 ### Project Promotion
-* Promote your articles with [Quuu]()
-* Promote your video with [Brandzooka]()
-* Promote your idea with [Reddit]()
-* Promote your landing page with [Launching Next](), [Startup Tabs](), [Reddit]
+
+Apart from writing articles and posting on social feeds/groups/hashtags/etc use [Buffer](), you can proudly shout about your app to anyone who will listen. Obviously, you’ve got your email list (Mailchimp) that you started with your Instapage integration and you send progress emails, offers/contests, beta periods, and article emails
+
+* Promote your articles with [Quuu](https://www.quuupromote.co/)
+* Promote your video with [Brandzooka](https://brandzooka.com/content-creators)
+* Promote your idea with [Reddit](https://www.reddit.com/r/startups/)
+* Promote your landing page with [Launching Next](https://www.launchingnext.com/submit/), [Startup Tabs](https://startuptabs.typeform.com/to/S8R5So), [Reddit](https://www.reddit.com/r/startups/)
 * Promote your functional beta version with [Betalist](https://betalist.com/), [Launching Next](https://www.launchingnext.com/submit/), [Startup Buffer](https://startupbuffer.com/), [Hacker News](https://news.ycombinator.com/show), [Reddit](https://www.reddit.com/r/startups/)
 * Promote your launch with [Product Hunt](https://growthhackers.com/articles/how-to-get-featured-on-product-hunt), [Launching Next](https://www.launchingnext.com/submit/), [Startup Buffer](https://startupbuffer.com/), [Hacker News](https://news.ycombinator.com/show), [Reddit](https://www.reddit.com/r/startups/)
 
@@ -236,9 +239,11 @@ Join now! Start developing. Help others and get paid.
 ## Accompaniments
 * [MEGA!](https://mega.nz) end-to-end encrypted cloud collaboration platform
 * [fman](https://fman.io/) Dual-pane file manager for Mac, Windows and Linux  
-<sup>[back to table of contents](#table-of-contents)</sup>
-[De-Google Yourself with NextCloud (also CPanel Intro)](https://youtu.be/6Nwt4hmVYBY)
+[MonkeyLearn](https://monkeylearn.com/) Turn tweets, emails, documents, webpages and more into actionable data. Automate 
+business processes and save hours of manual data processing.  
+[De-Google Yourself with NextCloud (also CPanel Intro)](https://youtu.be/6Nwt4hmVYBY)  
 
+<sup>[back to table of contents](#table-of-contents)</sup>
 ----------------------------------
 ## Support the Project 
 Find this useful?
