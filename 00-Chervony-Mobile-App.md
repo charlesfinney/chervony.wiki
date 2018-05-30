@@ -286,10 +286,10 @@ Or Telephone:
 <sup>[back to table of contents](#table-of-contents)</sup>
   
 ## Credits: 
-Anatoly Burov - Lead Developer
-Charles Finney - Co-Founder
-Tim Roosevelt - Co-Founder
-Include a section for credits in order to highlight and link to the authors of your project.
+[Anatoly Burov](https://github.com/shkeletor) - Lead Developer  
+[Charles Finney](https://github.com/charlesfinney) - Co-Founder  
+[Tim Roosevelt](https://github.com/Troosey) - Co-Founder  
+Include a section for credits in order to highlight and link to the authors of your project.  
 
 <sup>[back to table of contents](#table-of-contents)</sup>
 
@@ -297,4 +297,3 @@ Include a section for credits in order to highlight and link to the authors of y
 
 The content of this project itself is licensed under the [Creative Commons Attribution 3.0 license](https://creativecommons.org/licenses/by/3.0/us/deed.en_US), and the underlying source code used to format and display that content is licensed under the [MIT license](https://opensource.org/licenses/mit-license.php).
 
-<sup>[back to table of contents](#table-of-contents)</sup>
