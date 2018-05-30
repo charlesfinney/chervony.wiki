@@ -1,6 +1,6 @@
 #### You are very welcome to [contribute info or links](https://github.com/charlesfinney/colearning_roadmap/issues/new)
-## Todo
-
+## Todo back to table of contents and HR
+* standardize 
 * add contact links 
 * contact mentors & Advisers 
 * setup contribute info or links with new issue template
