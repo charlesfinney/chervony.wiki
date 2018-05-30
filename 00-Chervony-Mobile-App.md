@@ -42,7 +42,7 @@ Russian app for crypto ATM's and Michelin guide for establishments accepting cry
 *    [License](#license) 
 ***
 ## Contribute to the Project
-[Project Pad enables companies to install transparent planning processes. We identify matching project roles and employees (or freelancers) based on skill requirements and individual competencies.](https://project-pad.com/?ref=betalist)
+[Project Pad](https://project-pad.com/?ref=betalist) enables companies to install transparent planning processes. We identify matching project roles and employees (or freelancers) based on skill requirements and individual competencies.
 
 <sup>[back to table of contents](#table-of-contents)</sup>
 
