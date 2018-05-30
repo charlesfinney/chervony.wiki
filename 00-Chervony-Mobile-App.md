@@ -1,14 +1,13 @@
+#### You are very welcome to [contribute info or links](https://github.com/charlesfinney/colearning_roadmap/issues/new)
 ## Todo
-* add  hero image
+
 * add contact links 
 * contact mentors & Advisers 
 * setup contribute info or links with new issue template
-<p align="center"><img src="https://github.com/charlesfinney/chervony/" width="400" alt="Chervony Mobile App"></p>
+<p align="center"><img src="https://github.com/charlesfinney/chervony/blob/master/site_images/chervonyLogo.png" width="400" alt="Chervony Mobile App"></p>
 
 ## Project Purpose: 
 Russian app for crypto ATM's and Michelin guide for establishments accepting crypto currencies+
-
-#### You are very welcome to [contribute info or links](https://github.com/charlesfinney/colearning_roadmap/issues/new)
 
 ## Table of Contents: 
 *    [Contribute to the Project](#contribute-to-the-project)  
@@ -65,14 +64,11 @@ the Top Grossing apps in each category of the App Store, and specifically look f
 
 ### Competitive Examples
 [BTC Radar](https://coinatmradar.com/country/177/bitcoin-atm-russian-federation/)  
-
+[localbitcoins](https://localbitcoins.com/)
 https://money.yandex.ru/
 ***
 
 <sup>[back to table of contents](#table-of-contents)</sup>
-
-
-
 
 ### Revenue Model
 Opportunities for community or opposition apps, some will not want google assistant rankings 
@@ -89,12 +85,14 @@ exits strategies:
 <sup>[back to table of contents](#table-of-contents)</sup>
 
 ## Name and Tagline
-[launchaco](https://www.launchaco.com/logo)
-[99designs](https://99designs.com/logo-design) will create a logo for you
+nomen est omen
+  
 <sup>[back to table of contents](#table-of-contents)</sup>
 
 ### Logo and Trademarks
-[Online International Trademark Search Engines](https://www.trademarkia.com/)   
+[launchaco.com Free Online Logo Maker](https://www.launchaco.com/logo)  
+[99designs](https://99designs.com/logo-design) will create a logo for you  
+[Online International Trademark Search Engines](https://www.trademarkia.com/)  
  
 <sup>[back to table of contents](#table-of-contents)</sup>
 
