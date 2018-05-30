@@ -67,7 +67,12 @@ the Top Grossing apps in each category of the App Store, and specifically look f
 [BTC Radar](https://coinatmradar.com/country/177/bitcoin-atm-russian-federation/)  
 
 https://money.yandex.ru/
+***
+
 <sup>[back to table of contents](#table-of-contents)</sup>
+
+
+
 
 ### Revenue Model
 Opportunities for community or opposition apps, some will not want google assistant rankings 
