@@ -167,7 +167,7 @@ Another great example of an explainer video [Airbnb](https://vimeo.com/86659940)
 
 ### Project Promotion
 
-Apart from writing articles and posting on social feeds/groups/hashtags/etc use [Buffer](), you can proudly shout about your app to anyone who will listen. Obviously, you’ve got your email list (Mailchimp) that you started with your Instapage integration and you send progress emails, offers/contests, beta periods, and article emails
+Apart from writing articles and posting on social feeds/groups/hashtags/etc use [Buffer](https://buffer.com/), you can proudly shout about your project to anyone who will listen. Obviously, you’ve got your email list [Mailchimp](https://mailchimp.com/) that you started with your [Instapage](https://instapage.com/) integration and you send progress emails, offers/contests, beta periods, and article emails
 
 * Promote your articles with [Quuu](https://www.quuupromote.co/)
 * Promote your video with [Brandzooka](https://brandzooka.com/content-creators)
