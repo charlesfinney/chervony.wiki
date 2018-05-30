@@ -51,7 +51,7 @@ Russian app for crypto ATM's and Michelin guide for establishments accepting cry
 1. Who is the project for?
 1. What problem does it attack?
 1. What are the benefits?
-
+the Top Grossing apps in each category of the App Store, and specifically look for apps that rank well (i.e. they were making money!) but that suck: they looked poorly built, or had bad reviews, or some combination thereof.  
 <sup>[back to table of contents](#table-of-contents)</sup>
 
 ### Target Customers
@@ -64,7 +64,9 @@ Russian app for crypto ATM's and Michelin guide for establishments accepting cry
 <sup>[back to table of contents](#table-of-contents)</sup>
 
 ### Competitive Examples
+[BTC Radar](https://coinatmradar.com/country/177/bitcoin-atm-russian-federation/)  
 
+https://money.yandex.ru/
 <sup>[back to table of contents](#table-of-contents)</sup>
 
 ### Revenue Model
@@ -120,6 +122,7 @@ exits strategies:
 
 ### Technological Requirements
 #### Geocode and Geoparse Places to X, Y, and Z - worldwide  
+This is a geocoding/geoparsing API. It receives text input and outputs location information
 https://geocode.xyz/%20,%20St%20Petersburg,%20RU  
 #### [Angage](https://angage.net/)
 Private info on thousands of e-commerce stores and products.
