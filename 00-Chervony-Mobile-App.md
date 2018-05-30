@@ -119,7 +119,8 @@ exits strategies:
 <sup>[back to table of contents](#table-of-contents)</sup>
 
 ### Technological Requirements
-
+Geocode and Geoparse Places to X, Y, and Z - worldwide  
+https://geocode.xyz/%20,%20St%20Petersburg,%20RU
 <sup>[back to table of contents](#table-of-contents)</sup>
 
 ### Project Budget
