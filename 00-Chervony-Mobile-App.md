@@ -96,6 +96,7 @@ exits strategies:
 <sup>[back to table of contents](#table-of-contents)</sup>
 
 ##  Wireframing and Mockups
+* [invision design app](https://www.invisionapp.com/)  
 * [overflow; user flow diagrams that tell a story.](https://overflow.io/?ref=betalist)
 * [sketchapp.com](https://sketchapp.com/)
 
@@ -242,7 +243,7 @@ Join now! Start developing. Help others and get paid.
 [MonkeyLearn](https://monkeylearn.com/) Turn tweets, emails, documents, webpages and more into actionable data. Automate 
 business processes and save hours of manual data processing.  
 [De-Google Yourself with NextCloud (also CPanel Intro)](https://youtu.be/6Nwt4hmVYBY)  
-
+https://fman.io/blog/google-omaha-tutorial/
 <sup>[back to table of contents](#table-of-contents)</sup>
 ----------------------------------
 ## Support the Project 
