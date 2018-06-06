@@ -36,6 +36,7 @@ Russian app for crypto ATM's and Michelin guide for establishments accepting cry
      *    [Explainer Video](#explainer-video)
      *    [Project Promotion](#project-promotion)
 *    [Join Our Team](#join-our-team)
+*    [Outsourcing](#outsourcing) 
 *    [Accompaniments](#accompaniments)
 *    [Support the Project](#support-the-cause)  
 *    [Contact us](#contact)  
@@ -246,9 +247,10 @@ Examples
   
 Payout range from $50 up to $500 per contribution depending on module complexity.
 Join now! Start developing. Help others and get paid.  
-
+***
 <sup>[back to table of contents](#table-of-contents)</sup>  
-
+## Outsourcing
+[The Bounties Network](https://bounties.network/) makes it easy to outsource the completion of any task
 ## Accompaniments
 * [MEGA!](https://mega.nz) end-to-end encrypted cloud collaboration platform
 * [fman](https://fman.io/) Dual-pane file manager for Mac, Windows and Linux  
