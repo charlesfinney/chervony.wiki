@@ -1,5 +1,6 @@
 #### You are very welcome to [contribute info or links](https://github.com/charlesfinney/colearning_roadmap/issues/new)
-## Todo back to table of contents and HR
+## Todo 
+* back to table of contents and HR
 * standardize 
 * add contact links 
 * contact mentors & Advisers 
@@ -51,6 +52,7 @@ Russian app for crypto ATM's and Michelin guide for establishments accepting cry
 1. What problem does it attack?
 1. What are the benefits?
 the Top Grossing apps in each category of the App Store, and specifically look for apps that rank well (i.e. they were making money!) but that suck: they looked poorly built, or had bad reviews, or some combination thereof.  
+
 <sup>[back to table of contents](#table-of-contents)</sup>
 
 ### Target Customers
@@ -273,7 +275,7 @@ If you'd like to donate towards our efforts in the open source world, you can us
 [Zoom 589-756-1542](https://zoom.us/j/5897561542) 
 You are invited to contact us via a Zoom meeting. 
 
-Join from PC, Mac, Linux, iOS or Android: https://zoom.us/j/5897561542
+Join from PC, Mac, Linux, iOS or Android: `https://zoom.us/j/5897561542`
 
 Or iPhone one-tap:  
     US: +14086380986,,5897561542#  or +16465588665,,5897561542#  
