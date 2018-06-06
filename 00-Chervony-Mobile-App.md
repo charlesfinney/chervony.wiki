@@ -45,7 +45,7 @@ Russian app for crypto ATM's and Michelin guide for establishments accepting cry
 ***
 ## Contribute to the Project
 [Project Pad](https://project-pad.com/?ref=betalist) enables companies to install transparent planning processes. We identify matching project roles and employees (or freelancers) based on skill requirements and individual competencies.
-
+***
 <sup>[back to table of contents](#table-of-contents)</sup>
 
 ## Project Objective and Scope
@@ -53,16 +53,16 @@ Russian app for crypto ATM's and Michelin guide for establishments accepting cry
 1. What problem does it attack?
 1. What are the benefits?
 the Top Grossing apps in each category of the App Store, and specifically look for apps that rank well (i.e. they were making money!) but that suck: they looked poorly built, or had bad reviews, or some combination thereof.  
-
+***
 <sup>[back to table of contents](#table-of-contents)</sup>
 
 ### Target Customers
 * Tourists and Locals looking for the nearest BTC ATM
-
+***
 <sup>[back to table of contents](#table-of-contents)</sup>
 
 ### Painpoints and Solutions
-
+***
 <sup>[back to table of contents](#table-of-contents)</sup>
 
 ### Competitive Examples
@@ -70,7 +70,6 @@ the Top Grossing apps in each category of the App Store, and specifically look f
 [localbitcoins](https://localbitcoins.com/)
 https://money.yandex.ru/
 ***
-
 <sup>[back to table of contents](#table-of-contents)</sup>
 
 ### Revenue Model
@@ -84,23 +83,26 @@ exits strategies:
 1. Super apps / assistants  
 1. Streamed to device  
   Most popular apps are just optimized websites, integrated in a extra program. If sites like Facebook and YouTube were better optimized inside browsers, all those apps would be redundant. 
-
+***
 <sup>[back to table of contents](#table-of-contents)</sup>
 
 ## Name and Tagline
 nomen est omen
-  
+
+***  
 <sup>[back to table of contents](#table-of-contents)</sup>
 
 ### Logo and Trademarks
 [launchaco.com Free Online Logo Maker](https://www.launchaco.com/logo)  
 [99designs](https://99designs.com/logo-design) will create a logo for you  
 [Online International Trademark Search Engines](https://www.trademarkia.com/)  
- 
+
+***
 <sup>[back to table of contents](#table-of-contents)</sup>
 
 ### Domain registration
 
+***
 <sup>[back to table of contents](#table-of-contents)</sup>
 
 ##  Wireframing and Mockups
@@ -108,10 +110,12 @@ nomen est omen
 * [overflow; user flow diagrams that tell a story.](https://overflow.io/?ref=betalist)
 * [sketchapp.com](https://sketchapp.com/)
 
+***
 <sup>[back to table of contents](#table-of-contents)</sup>
 
 ## Timeline
 
+***
 <sup>[back to table of contents](#table-of-contents)</sup>
 
 ## Mentors and Advisers
@@ -119,11 +123,12 @@ nomen est omen
 [Sally Stratso](https://www.sallystratso.com/)  
 [Lawrence Mills Davis](http://project10x.com/bio/)  
   
-  
+***
 <sup>[back to table of contents](#table-of-contents)</sup>
 
 ## Project Management
 
+***
 <sup>[back to table of contents](#table-of-contents)</sup>
 
 ### Technological Requirements
@@ -133,10 +138,11 @@ https://geocode.xyz/%20,%20St%20Petersburg,%20RU
 #### [Angage](https://angage.net/)
 Private info on thousands of e-commerce stores and products.
 https://angage.net/sales-map
+***
 <sup>[back to table of contents](#table-of-contents)</sup>
 
 ### Project Budget
-
+***
 <sup>[back to table of contents](#table-of-contents)</sup>
 
 ### Dev Environment
@@ -145,7 +151,7 @@ https://angage.net/sales-map
 <sup>[back to table of contents](#table-of-contents)</sup>
 
 ### Testing
-
+***
 <sup>[back to table of contents](#table-of-contents)</sup>
 
 ### Project Deployment
@@ -153,19 +159,19 @@ https://angage.net/sales-map
 <sup>[back to table of contents](#table-of-contents)</sup>
 
 ### Welcome aboard page
-
+***
 <sup>[back to table of contents](#table-of-contents)</sup>
 
 ## Project Marketing
-
+***
 <sup>[back to table of contents](#table-of-contents)</sup>
 
 ### Landing page
-
+***
 <sup>[back to table of contents](#table-of-contents)</sup>
 
 ### Medium Article
-
+***
 <sup>[back to table of contents](#table-of-contents)</sup>
 
 ### Explainer Video
@@ -176,11 +182,10 @@ Another great example of an explainer video [Airbnb](https://vimeo.com/86659940)
 [Animated explainer videos](https://hound-studio.com/)  
   
 [Eye-tracking studies show internet readers pay close attention to information-carrying images](https://www.nngroup.com/articles/photos-as-web-content/)  
-
+***
 <sup>[back to table of contents](#table-of-contents)</sup>
 
 ### Project Promotion
-
 Apart from writing articles and posting on social feeds/groups/hashtags/etc use [Buffer](https://buffer.com/), you can proudly shout about your project to anyone who will listen. Obviously, you’ve got your email list [Mailchimp](https://mailchimp.com/) that you started with your [Instapage](https://instapage.com/) integration and you send progress emails, offers/contests, beta periods, and article emails
 * add your product to [indiehackers](https://www.indiehackers.com/new-product)
 * Promote your articles with [Quuu](https://www.quuupromote.co/)
@@ -189,49 +194,32 @@ Apart from writing articles and posting on social feeds/groups/hashtags/etc use 
 * Promote your landing page with [Launching Next](https://www.launchingnext.com/submit/), [Startup Tabs](https://startuptabs.typeform.com/to/S8R5So), [Reddit](https://www.reddit.com/r/startups/)
 * Promote your functional beta version with [Betalist](https://betalist.com/), [Launching Next](https://www.launchingnext.com/submit/), [Startup Buffer](https://startupbuffer.com/), [Hacker News](https://news.ycombinator.com/show), [Reddit](https://www.reddit.com/r/startups/)
 * Promote your launch with [Product Hunt](https://growthhackers.com/articles/how-to-get-featured-on-product-hunt), [Launching Next](https://www.launchingnext.com/submit/), [Startup Buffer](https://startupbuffer.com/), [Hacker News](https://news.ycombinator.com/show), [Reddit](https://www.reddit.com/r/startups/)
-
+***
 <sup>[back to table of contents](#table-of-contents)</sup>
 
-***
 ## Defining our Customers and Painpoints;
 Tourists and Locals looking for the nearest BTC ATM
+***
+<sup>[back to table of contents](#table-of-contents)</sup>
+
 ## Installation: 
 Installation is the next section in an effective README. Tell other users how to install your project locally. Optionally, include a gif to make the process even more clear for other people.
-
+***
 <sup>[back to table of contents](#table-of-contents)</sup>
-*-
+
 ## Usage: 
 The next section is usage, in which you instruct other people on how to use your project after they’ve installed it. This would also be a good place to include screenshots of your project in action.
 ![Linux Filesystem Basics](https://github.com/charlesfinney/linux_course/blob/master/page_media/images/LinuxFilesystem.png)
-  
+***
 <sup>[back to table of contents](#table-of-contents)</sup>
-  
-## Directory structure of Ubuntu Linux
-Ubuntu directory structure is a directory tree structure very much similar to directory structure of Unix. There is a resemblance between Unix directory structure and directory structure of Ubuntu Linux. The Ubuntu Linux directory structure contains the root directory  ‘/’  at the top with the remaining Linux system directories and file structure like hard disk, partition and other data files falling under it. It is a tree like structure and the top of the tree i.e., the highest level in the file system is the root directory ‘/’.
-Some important Ubuntu Linux system directories are
 
-1. /bin: This directory contains important binary application. It would contain the executable file for command like ls, cal, grep etc which are used in everyday Linux environment, directly or indirectly.  
-2. /boot: This directory contains the files needed for booting up the operating system. It include the kernel (vmlinux), ramdisk image (initrd.lz) and bootloader configuration files.
-3. /dev: This Ubuntu Linux directory does not consume any space on disk and is used to keep track of devices connected to the computer including the ones which are a part of the CPU such as the disks, mouse, display,graphics card etc.
-4. /etc: This is the place where you can find the configuration files of the base OS and other installed applications and startup scripts. It contain all the configuration files, ranging from the ones which control the booting of computer to the ones which can change the behavior of installed software and services.
-5. /home: It is the user profile folder in Linux similar to the c:/ user folder in Windows. Each user on the system would have a separate directory within this sub-directory.
-6. /lib: The system libraries required for the proper functioning of installed software are present in this  Linux directory. ‘Library’ in context of computing is define as a reusable resource that can be used by more then one software.
-7. /lost+found: This contains the lost and found files of your / directory.
-8. /media:This directory is not a part of the Linux directory structure. It is the system directory file which help to recognize all the mounted removable media such as CD, external hard drives, USB drives, cameras etc.
-9. /mnt: This Linux directory is used to create mount point for other systems which are attached to the computer on boot, e.g. Windows partitions.
-10. /opt: This directory provides a location for optional applications to be installed.
-11. /proc: This virtual directory does not consume any space on disk but exists only in the system memory. This directory is freely available for browsing only to the ‘root’ user.
-12. root: This is commonly known as the slash-root directory, it refer to ‘/’ as root in Ubuntu Linux.
-13. /sbin: This directory is also available to root user. It contains commands to change system wide settings.
-14. /srv:  This directory acts as a temporary location for data meant to be used by servers.
-15. /sys: This directory contains system-specific information meant as reference for other applications.
-16. /tmp: As the mane suggest, it acts as storage for temporary files.
-17. /usr: This is where most of your applications and files will be stored, as anything present here is available for all users to acccess. It can be also be called as the program files folder for Linux.
-18. /var: This is a directory for variable files such as logs and databases. Notice the contrast with the /tmp directory.  
+## title
+
+***
 <sup>[back to table of contents](#table-of-contents)</sup>  
 ## Contributing: 
 Larger projects often have sections on contributing to their project, in which contribution instructions are outlined. Sometimes, this is a separate file. If you have specific contribution preferences, explain them so that other developers know how to best contribute to your work. To learn more about how to help others contribute, check out the guide for setting guidelines for repository contributors.
-
+***
 <sup>[back to table of contents](#table-of-contents)</sup>  
 
 ## Join Our Team
@@ -249,15 +237,20 @@ Payout range from $50 up to $500 per contribution depending on module complexity
 Join now! Start developing. Help others and get paid.  
 ***
 <sup>[back to table of contents](#table-of-contents)</sup>  
+
 ## Outsourcing
 [The Bounties Network](https://bounties.network/) makes it easy to outsource the completion of any task
+***
+<sup>[back to table of contents](#table-of-contents)</sup>  
+
 ## Accompaniments
 * [MEGA!](https://mega.nz) end-to-end encrypted cloud collaboration platform
 * [fman](https://fman.io/) Dual-pane file manager for Mac, Windows and Linux  
-[MonkeyLearn](https://monkeylearn.com/) Turn tweets, emails, documents, webpages and more into actionable data. Automate 
+* [MonkeyLearn](https://monkeylearn.com/) Turn tweets, emails, documents, webpages and more into actionable data. Automate 
 business processes and save hours of manual data processing.  
-[De-Google Yourself with NextCloud (also CPanel Intro)](https://youtu.be/6Nwt4hmVYBY)  
+* [De-Google Yourself with NextCloud (also CPanel Intro)](https://youtu.be/6Nwt4hmVYBY)  
 https://fman.io/blog/google-omaha-tutorial/
+***
 <sup>[back to table of contents](#table-of-contents)</sup>
 ----------------------------------
 ## Support the Project 
@@ -270,7 +263,7 @@ If you'd like to donate towards our efforts in the open source world, you can us
 - **[LTC](http://coinbin.org/ltc)**: `$$$$$$`
 - **[LBC](http://coinbin.org/lbc)**: `$$$$$$`
 - **[SC](http://coinbin.org/sc)**: `$$$$$$`
-
+***
 <sup>[back to table of contents](#table-of-contents)</sup>
 
 ## contact:
@@ -286,7 +279,7 @@ Or Telephone:
         US: +1 408 638 0986  or +1 646 558 8665  
     Meeting ID: 589 756 1542  
     International numbers available: https://zoom.us/u/d5tyQ1qz1  
-
+***
 <sup>[back to table of contents](#table-of-contents)</sup>
   
 ## Credits: 
@@ -294,7 +287,7 @@ Or Telephone:
 [Charles Finney](https://github.com/charlesfinney) - Co-Founder  
 [Tim Roosevelt](https://github.com/Troosey) - Co-Founder  
 Include a section for credits in order to highlight and link to the authors of your project.  
-
+***
 <sup>[back to table of contents](#table-of-contents)</sup>
 
 ## License
