@@ -68,7 +68,8 @@ the Top Grossing apps in each category of the App Store, and specifically look f
 ### Competitive Examples
 [BTC Radar](https://coinatmradar.com/country/177/bitcoin-atm-russian-federation/)  
 [localbitcoins](https://localbitcoins.com/)
-https://money.yandex.ru/
+[money.yandex.ru/](https://money.yandex.ru/)
+[bestchange.ru](http://www.bestchange.ru/)
 ***
 <sup>[back to table of contents](#table-of-contents)</sup>
 
